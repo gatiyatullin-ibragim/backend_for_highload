@@ -1,0 +1,34 @@
+# SIS 4, вывод из нагрузочного теста: worker I/O-bound (ждёт провайдера), CPU у него ~20 %,
+# поэтому HPA по CPU его не масштабирует, пока лаг Kafka растёт (scale/REPORT.md §5).
+# KEDA масштабирует по лагу consumer group: реплик = ceil(lag / lagThreshold), не больше
+# числа партиций (12) — лишние consumer-ы в группе простаивали бы.
+# Применять вместо HPA из 50-worker.yaml (нужен установленный KEDA):
+#   kubectl -n sis4 delete hpa notification-worker; kubectl apply -f k8s/60-worker-keda.yaml
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata: {name: notification-worker, namespace: sis4}
+spec:
+  scaleTargetRef: {name: notification-worker}
+  minReplicaCount: 1
+  maxReplicaCount: 12
+  pollingInterval: 5
+  cooldownPeriod: 60
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleUp:
+          stabilizationWindowSeconds: 0
+          policies: [{type: Percent, value: 100, periodSeconds: 15}]
+        # Лаг — это запас, а не поток: после разгрузки очереди он ≈0 при любой входящей скорости.
+        # Резкий scale-down (12 → 1 за 15 с) давал «пилу» 12→1→12 (прогон D). Снижаем медленно.
+        scaleDown:
+          stabilizationWindowSeconds: 180
+          policies: [{type: Pods, value: 1, periodSeconds: 30}]
+  triggers:
+  - type: kafka
+    metadata:
+      bootstrapServers: kafka.sis4.svc:9092
+      consumerGroup: notif-workers
+      topic: notifications
+      lagThreshold: "2000"
+      offsetResetPolicy: earliest

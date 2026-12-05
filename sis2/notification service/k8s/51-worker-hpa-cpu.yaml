@@ -1,0 +1,18 @@
+# Вариант без KEDA: HPA по CPU. Прогоны B/C показали, что для I/O-bound worker-а он не работает
+# (CPU ~20 %, реплика одна, лаг растёт до 235k). Используется, только если KEDA не установлен.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: notification-worker, namespace: sis4}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: notification-worker}
+  minReplicas: 1
+  maxReplicas: 6
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: Utilization, averageUtilization: 60}}
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies: [{type: Percent, value: 100, periodSeconds: 15}]
+    scaleDown:
+      stabilizationWindowSeconds: 60

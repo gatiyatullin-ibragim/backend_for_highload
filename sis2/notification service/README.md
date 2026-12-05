@@ -84,3 +84,44 @@ STORE=postgres DATABASE_URL='postgres://postgres@127.0.0.1:5432/notif?sslmode=di
 
 Without PgBouncer/replica point `DATABASE_URL` to Postgres directly and leave `DATABASE_RO_URL` empty.
 The 3000 RPS load test from the previous section works unchanged against either store.
+
+## SIS #4 extension: scale-out and resilience
+
+SIS 4 adds caching, async processing, resilience patterns, Kubernetes with autoscaling, a load test
+and a bottleneck analysis to the same service. **Report: [`scale/REPORT.md`](scale/REPORT.md)**.
+
+```
+notification service/
+├── server/main.go      API (MODE=api): Redis cache-aside, Kafka publish, breakers, bulkhead, graceful shutdown
+├── server/worker.go    worker (MODE=worker): Kafka consumer, provider retry+breaker, DLQ, batch UPDATE, reconciler
+├── cache/              Redis (status cache + idempotency keys), every error = cache miss
+├── queue/              Kafka producer/consumer (franz-go), topics notifications / notifications.dlq
+├── resilience/         circuit breaker, retry with exponential backoff + full jitter (+ unit tests)
+├── metrics/            Prometheus metrics on :8080/metrics
+├── cmd/loadgen/        open-loop gRPC load generator (per-second CSV, p50/p95/p99, error codes)
+├── k8s/                manifests: PostgreSQL, PgBouncer, Redis, Kafka (KRaft), API + HPA, worker + KEDA
+├── db/sql/sis4_extension.sql   partial index for the reconciler
+└── scale/              REPORT.md, run_load.sh / reset.sh / chaos.sh, results/ (raw CSV + samples)
+```
+
+Request path: `SendNotification` → Redis (idempotency key) → PostgreSQL (one-statement insert, status
+`accepted`) → Redis write-through → async publish to Kafka → response. Worker: Kafka → provider
+(retry + breaker) → batch `UPDATE` status `delivered`/`failed` (+ DLQ) → Redis → commit offset.
+`GetStatus` → Redis → (miss) PostgreSQL with singleflight.
+
+Run (kind, Docker Desktop):
+
+```bash
+kind create cluster --name sis4
+kubectl apply -f https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.8.0/components.yaml
+kubectl -n kube-system patch deploy metrics-server --type=json \
+  -p='[{"op":"add","path":"/spec/template/spec/containers/0/args/-","value":"--kubelet-insecure-tls"}]'
+kubectl apply --server-side -f https://github.com/kedacore/keda/releases/download/v2.18.0/keda-2.18.0.yaml  # optional
+docker build -t notification-service:sis4 . && kind load docker-image --name sis4 notification-service:sis4
+k8s/deploy.sh
+scale/run_load.sh my_run -target dns:///notification-api-headless:50051 -lb round_robin \
+  -stages 60s:1000,60s:4000,60s:8000,60s:10000
+```
+
+Locally without Kubernetes the service still runs as in SIS 2/3: `REDIS_ADDR` and `KAFKA_BROKERS` are
+optional (empty = no cache / no queue).

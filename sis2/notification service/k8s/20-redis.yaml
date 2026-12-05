@@ -1,0 +1,30 @@
+# Redis — кэш статусов и ключей идемпотентности. Без персистентности (кэш можно потерять),
+# allkeys-lru: при нехватке памяти вытесняем старое, а не отказываем в записи.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: redis, namespace: sis4}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: redis}}
+  template:
+    metadata: {labels: {app: redis}}
+    spec:
+      priorityClassName: sis4-stateful
+      containers:
+      - name: redis
+        image: redis:7.4-alpine
+        args: ["--maxmemory", "200mb", "--maxmemory-policy", "allkeys-lru", "--save", "", "--appendonly", "no"]
+        ports: [{containerPort: 6379}]
+        resources:
+          requests: {cpu: 250m, memory: 128Mi}
+          limits: {cpu: "1", memory: 256Mi}
+        readinessProbe:
+          exec: {command: ["redis-cli", "ping"]}
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata: {name: redis, namespace: sis4}
+spec:
+  selector: {app: redis}
+  ports: [{port: 6379}]

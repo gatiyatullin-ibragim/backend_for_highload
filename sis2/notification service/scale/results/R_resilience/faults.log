@@ -1,0 +1,9 @@
+t=30 10:48:56 redis DOWN (scale 0)
+t=90 10:49:56 redis UP
+t=150 10:50:56 kafka DOWN (scale 0)
+t=210 10:51:56 kafka UP (emptyDir: topics/offsets lost)
+t=300 10:53:26 provider outage: fail 100%
+t=360 10:54:26 provider recovered
+t=420 10:55:26 api rolling restart
+t=500 10:56:46 pgbouncer pod killed
+t=560 10:57:46 end of faults

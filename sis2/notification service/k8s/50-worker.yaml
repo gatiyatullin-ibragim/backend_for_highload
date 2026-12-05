@@ -1,0 +1,36 @@
+# Worker: consumer group по топику notifications. Реплик не больше числа партиций (12).
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: notification-worker, namespace: sis4}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: notification-worker}}
+  template:
+    metadata: {labels: {app: notification-worker}}
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+      - name: worker
+        image: notification-service:sis4
+        imagePullPolicy: Never
+        env:
+        - {name: MODE, value: worker}
+        - {name: STORE, value: postgres}
+        - {name: DATABASE_URL, value: "postgres://notif:notif@pgbouncer:6432/notif?sslmode=disable"}
+        - {name: DB_MAX_CONNS, value: "4"}
+        - {name: REDIS_ADDR, value: "redis:6379"}
+        - {name: KAFKA_BROKERS, value: "kafka:9092"}
+        - {name: PROVIDER_LATENCY, value: "20ms"}
+        - {name: PROVIDER_FAIL_PERMILLE, value: "10"}
+        - {name: WORKER_CONCURRENCY, value: "64"}
+        - {name: GOMAXPROCS, value: "1"}
+        # больше максимальной ожидаемой задержки очереди: иначе reconciler пересылает события,
+        # которые просто ждут в лаге (лишние дубли, прогон D)
+        - {name: RECONCILE_AFTER, value: "10m"}
+        ports: [{name: http, containerPort: 8080}]
+        resources:
+          requests: {cpu: 200m, memory: 64Mi}
+          limits: {cpu: 500m, memory: 256Mi}
+        livenessProbe:
+          httpGet: {path: /healthz, port: http}
+          periodSeconds: 10

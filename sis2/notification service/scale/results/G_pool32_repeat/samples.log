@@ -1,0 +1,1561 @@
+=== 09:39:26
+hpa keda-hpa-notification-worker (avg) replicas=1
+hpa notification-api 0%/60% replicas=2
+top kafka-0 115m 653Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 1m 51Mi
+top notification-worker-7bccd695f9-2j66g 4m 27Mi
+top notification-worker-7bccd695f9-ll4kb 4m 23Mi
+top notification-worker-7bccd695f9-t9q9r 5m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 2m 8Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|Client|ClientRead|idle|32
+pgstat|11060377|16583758|8291326|5995267|675110738
+accepted|439
+pgb_pool cl_active=37 cl_waiting=0 sv_active=15 sv_idle=17 maxwait_ms=0
+redis ops=669
+=== 09:39:31
+hpa keda-hpa-notification-worker (avg) replicas=1
+hpa notification-api 0%/60% replicas=2
+top kafka-0 115m 653Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 1m 51Mi
+top notification-worker-7bccd695f9-2j66g 4m 27Mi
+top notification-worker-7bccd695f9-ll4kb 4m 23Mi
+top notification-worker-7bccd695f9-t9q9r 5m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 2m 8Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|Client|ClientRead|idle|32
+pgstat|11065938|16594452|8292878|6000650|675245962
+accepted|5284
+pgb_pool cl_active=37 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7626
+=== 09:39:36
+hpa keda-hpa-notification-worker (avg) replicas=1
+hpa notification-api 0%/60% replicas=2
+top kafka-0 115m 653Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 1m 51Mi
+top notification-worker-7bccd695f9-2j66g 4m 27Mi
+top pgbouncer-698d9dfc6-tbr4f 2m 8Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|Client|ClientRead|idle|31
+pg|IO|WalSync|active|1
+pgstat|11073566|16609404|8295163|6008140|675438863
+accepted|10900
+pgb_pool cl_active=35 cl_waiting=0 sv_active=2 sv_idle=30 maxwait_ms=0
+redis ops=7177
+=== 09:39:40
+hpa keda-hpa-notification-worker (avg) replicas=1
+hpa notification-api 0%/60% replicas=2
+top kafka-0 197m 654Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 142m 52Mi
+top notification-worker-7bccd695f9-2j66g 19m 27Mi
+top pgbouncer-698d9dfc6-tbr4f 7m 9Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|Client|ClientRead|idle|30
+pg|IO|WalSync|active|1
+pg|LWLock|WALWrite|active|1
+pgstat|11079897|16621986|8295209|6013973|675575088
+accepted|18278
+pgb_pool cl_active=35 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7080
+=== 09:39:45
+hpa keda-hpa-notification-worker (avg) replicas=1
+hpa notification-api 28%/60% replicas=2
+top kafka-0 197m 654Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 142m 52Mi
+top notification-worker-7bccd695f9-2j66g 19m 27Mi
+top pgbouncer-698d9dfc6-tbr4f 7m 9Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|Client|ClientRead|idle|28
+pg|CPU|-|active|2
+pg|IO|DataFileRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11087942|16638018|8295342|6021611|675750169
+accepted|25393
+pgb_pool cl_active=35 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7029
+=== 09:39:50
+hpa keda-hpa-notification-worker (avg) replicas=2
+hpa notification-api 28%/60% replicas=2
+top kafka-0 197m 654Mi
+top notification-api-7b8c77b4f7-8hzjq 1m 57Mi
+top notification-api-7b8c77b4f7-xxgxs 142m 52Mi
+top notification-worker-7bccd695f9-2j66g 19m 27Mi
+top pgbouncer-698d9dfc6-tbr4f 7m 9Mi
+top postgres-0 6m 604Mi
+top redis-58577c8767-bh4m9 14m 226Mi
+pg|LWLock|WALWrite|active|29
+pg|IO|DataFileRead|active|2
+pg|IO|WalSync|active|1
+pgstat|11096063|16654170|8295342|6028782|675929202
+accepted|32485
+pgb_pool cl_active=37 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7136
+=== 09:39:54
+hpa keda-hpa-notification-worker (avg) replicas=2
+hpa notification-api 28%/60% replicas=2
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 756m 20Mi
+top notification-api-7b8c77b4f7-8hzjq 290m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 395m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top pgbouncer-698d9dfc6-tbr4f 105m 9Mi
+top postgres-0 632m 605Mi
+top redis-58577c8767-bh4m9 125m 227Mi
+pg|Client|ClientRead|idle|30
+pg|Client|ClientRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11102854|16667712|8295342|6034683|676087500
+accepted|40102
+pgb_pool cl_active=37 cl_waiting=0 sv_active=4 sv_idle=28 maxwait_ms=0
+redis ops=7172
+=== 09:39:59
+hpa keda-hpa-notification-worker (avg) replicas=2
+hpa notification-api 28%/60% replicas=2
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 756m 20Mi
+top notification-api-7b8c77b4f7-8hzjq 290m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 395m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top pgbouncer-698d9dfc6-tbr4f 105m 9Mi
+top postgres-0 632m 605Mi
+top redis-58577c8767-bh4m9 125m 227Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|11110539|16682848|8295342|6041274|676266855
+accepted|47473
+pgb_pool cl_active=37 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7247
+=== 09:40:04
+hpa keda-hpa-notification-worker (avg) replicas=4
+hpa notification-api 137%/60% replicas=2
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 756m 20Mi
+top notification-api-7b8c77b4f7-8hzjq 290m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 395m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top pgbouncer-698d9dfc6-tbr4f 105m 9Mi
+top postgres-0 632m 605Mi
+top redis-58577c8767-bh4m9 125m 227Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|idle|2
+pgstat|11125143|16697808|8295342|6047761|676479473
+accepted|54645
+pgb_pool cl_active=43 cl_waiting=0 sv_active=1 sv_idle=31 maxwait_ms=0
+redis ops=3052
+=== 09:40:08
+hpa keda-hpa-notification-worker (avg) replicas=4
+hpa notification-api 137%/60% replicas=2
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8hzjq 391m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 383m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top notification-worker-7bccd695f9-lfv78 4m 5Mi
+top notification-worker-7bccd695f9-lxc65 1m 5Mi
+top pgbouncer-698d9dfc6-tbr4f 98m 9Mi
+top postgres-0 546m 605Mi
+top redis-58577c8767-bh4m9 149m 228Mi
+pg|Client|ClientRead|idle|29
+pg|CPU|-|active|2
+pg|LWLock|WALWrite|active|1
+pgstat|11134537|16712230|8295342|6054181|676671870
+accepted|61936
+pgb_pool cl_active=43 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7474
+=== 09:40:13
+hpa keda-hpa-notification-worker (avg) replicas=4
+hpa notification-api 137%/60% replicas=2
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8hzjq 391m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 383m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top notification-worker-7bccd695f9-lfv78 4m 5Mi
+top notification-worker-7bccd695f9-lxc65 1m 5Mi
+top pgbouncer-698d9dfc6-tbr4f 98m 9Mi
+top postgres-0 546m 605Mi
+top redis-58577c8767-bh4m9 149m 228Mi
+pg|Client|ClientRead|idle|29
+pg|CPU|-|active|1
+pg|IO|WalSync|active|1
+pg|LWLock|WALWrite|active|1
+pgstat|11142360|16725504|8295342|6060234|676853796
+accepted|69238
+pgb_pool cl_active=43 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=7344
+=== 09:40:18
+hpa keda-hpa-notification-worker (avg) replicas=4
+hpa notification-api 154%/60% replicas=4
+top kafka-0 386m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8hzjq 391m 58Mi
+top notification-api-7b8c77b4f7-xxgxs 383m 56Mi
+top notification-worker-7bccd695f9-2j66g 7m 27Mi
+top notification-worker-7bccd695f9-87l8v 1m 8Mi
+top notification-worker-7bccd695f9-lfv78 4m 5Mi
+top notification-worker-7bccd695f9-lxc65 1m 5Mi
+top pgbouncer-698d9dfc6-tbr4f 98m 9Mi
+top postgres-0 546m 605Mi
+top redis-58577c8767-bh4m9 149m 228Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|active|2
+pgstat|11151532|16741232|8301342|6072727|677157609
+accepted|63942
+pgb_pool cl_active=45 cl_waiting=0 sv_active=1 sv_idle=31 maxwait_ms=0
+redis ops=17589
+=== 09:40:22
+hpa keda-hpa-notification-worker (avg) replicas=8
+hpa notification-api 154%/60% replicas=4
+top kafka-0 292m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8gnn8 4m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 404m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 4m 5Mi
+top notification-api-7b8c77b4f7-xxgxs 406m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 7m 18Mi
+top notification-worker-7bccd695f9-7wp6g 7m 18Mi
+top notification-worker-7bccd695f9-87l8v 1m 13Mi
+top notification-worker-7bccd695f9-lbrcq 8m 22Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 5m 18Mi
+top notification-worker-7bccd695f9-ptzvz 10m 22Mi
+top pgbouncer-698d9dfc6-tbr4f 130m 9Mi
+top postgres-0 675m 606Mi
+top redis-58577c8767-bh4m9 146m 228Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|active|1
+pg|IO|WalSync|active|1
+pgstat|11159344|16755160|8359755|6129365|678254157
+accepted|9693
+pgb_pool cl_active=47 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=16996
+=== 09:40:27
+hpa keda-hpa-notification-worker (avg) replicas=8
+hpa notification-api 154%/60% replicas=4
+top kafka-0 292m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8gnn8 4m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 404m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 4m 5Mi
+top notification-api-7b8c77b4f7-xxgxs 406m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 7m 18Mi
+top notification-worker-7bccd695f9-7wp6g 7m 18Mi
+top notification-worker-7bccd695f9-87l8v 1m 13Mi
+top notification-worker-7bccd695f9-lbrcq 8m 22Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 5m 18Mi
+top notification-worker-7bccd695f9-ptzvz 10m 22Mi
+top pgbouncer-698d9dfc6-tbr4f 130m 9Mi
+top postgres-0 675m 606Mi
+top redis-58577c8767-bh4m9 146m 228Mi
+pg|Client|ClientRead|idle|32
+pgstat|11167329|16768698|8383783|6151964|678833095
+accepted|425
+pgb_pool cl_active=47 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=5386
+=== 09:40:32
+hpa keda-hpa-notification-worker (avg) replicas=8
+hpa notification-api 162%/60% replicas=6
+top kafka-0 292m 655Mi
+top loadgen-s6hhb 747m 29Mi
+top notification-api-7b8c77b4f7-8gnn8 4m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 404m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 4m 5Mi
+top notification-api-7b8c77b4f7-xxgxs 406m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 7m 18Mi
+top notification-worker-7bccd695f9-7wp6g 7m 18Mi
+top notification-worker-7bccd695f9-87l8v 1m 13Mi
+top notification-worker-7bccd695f9-lbrcq 8m 22Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 5m 18Mi
+top notification-worker-7bccd695f9-ptzvz 10m 22Mi
+top pgbouncer-698d9dfc6-tbr4f 130m 9Mi
+top postgres-0 675m 606Mi
+top redis-58577c8767-bh4m9 146m 228Mi
+pg|Client|ClientRead|idle|26
+pg|CPU|-|active|5
+pg|LWLock|WALWrite|active|1
+pgstat|11183855|16786414|8392534|6160442|679211010
+accepted|744
+pgb_pool cl_active=107 cl_waiting=0 sv_active=9 sv_idle=23 maxwait_ms=0
+redis ops=7920
+=== 09:40:36
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 162%/60% replicas=6
+top kafka-0 329m 736Mi
+top loadgen-s6hhb 754m 30Mi
+top notification-api-7b8c77b4f7-8gnn8 1m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 323m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 1m 5Mi
+top notification-api-7b8c77b4f7-g4244 72m 24Mi
+top notification-api-7b8c77b4f7-mx7mt 47m 24Mi
+top notification-api-7b8c77b4f7-xxgxs 305m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 20m 26Mi
+top notification-worker-7bccd695f9-jtn5b 25m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 24m 25Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 27m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 96m 8Mi
+top postgres-0 746m 612Mi
+top redis-58577c8767-bh4m9 151m 228Mi
+pg|Client|ClientRead|idle|28
+pg|LWLock|WALWrite|active|2
+pg|CPU|-|active|1
+pg|IO|WalSync|active|1
+pgstat|11204493|16815418|8406869|6175594|679786554
+accepted|775
+pgb_pool cl_active=108 cl_waiting=0 sv_active=8 sv_idle=24 maxwait_ms=0
+redis ops=6988
+=== 09:40:41
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 162%/60% replicas=6
+top kafka-0 329m 736Mi
+top loadgen-s6hhb 754m 30Mi
+top notification-api-7b8c77b4f7-8gnn8 1m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 323m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 1m 5Mi
+top notification-api-7b8c77b4f7-g4244 72m 24Mi
+top notification-api-7b8c77b4f7-mx7mt 47m 24Mi
+top notification-api-7b8c77b4f7-xxgxs 305m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 20m 26Mi
+top notification-worker-7bccd695f9-jtn5b 25m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 24m 25Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 27m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 96m 8Mi
+top postgres-0 746m 612Mi
+top redis-58577c8767-bh4m9 151m 228Mi
+pg|Client|ClientRead|idle|15
+pg|LWLock|WALWrite|active|10
+pg|IO|WalSync|active|2
+pg|CPU|-|active|2
+pg|IO|DataFileRead|active|1
+pg|CPU|-|idle|1
+pg|IO|DataFileRead|idle|1
+pgstat|11235822|16846784|8422530|6191715|680456001
+accepted|672
+pgb_pool cl_active=108 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=17520
+=== 09:40:46
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 49%/60% replicas=6
+top kafka-0 329m 736Mi
+top loadgen-s6hhb 754m 30Mi
+top notification-api-7b8c77b4f7-8gnn8 1m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 323m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 1m 5Mi
+top notification-api-7b8c77b4f7-g4244 72m 24Mi
+top notification-api-7b8c77b4f7-mx7mt 47m 24Mi
+top notification-api-7b8c77b4f7-xxgxs 305m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 20m 26Mi
+top notification-worker-7bccd695f9-jtn5b 25m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 24m 25Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 27m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 96m 8Mi
+top postgres-0 746m 612Mi
+top redis-58577c8767-bh4m9 151m 228Mi
+pg|Client|ClientRead|idle|21
+pg|LWLock|WALWrite|active|9
+pg|CPU|-|active|1
+pg|IO|WalSync|active|1
+pgstat|11251973|16876137|8437261|6207054|681023872
+accepted|692
+pgb_pool cl_active=108 cl_waiting=0 sv_active=7 sv_idle=25 maxwait_ms=0
+redis ops=17435
+=== 09:40:51
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 49%/60% replicas=6
+top kafka-0 329m 736Mi
+top loadgen-s6hhb 754m 30Mi
+top notification-api-7b8c77b4f7-8gnn8 1m 5Mi
+top notification-api-7b8c77b4f7-8hzjq 323m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 1m 5Mi
+top notification-api-7b8c77b4f7-g4244 72m 24Mi
+top notification-api-7b8c77b4f7-mx7mt 47m 24Mi
+top notification-api-7b8c77b4f7-xxgxs 305m 55Mi
+top notification-worker-7bccd695f9-2j66g 4m 30Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 20m 26Mi
+top notification-worker-7bccd695f9-jtn5b 25m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 24m 25Mi
+top notification-worker-7bccd695f9-lfv78 9m 22Mi
+top notification-worker-7bccd695f9-lxc65 27m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 96m 8Mi
+top postgres-0 746m 612Mi
+top redis-58577c8767-bh4m9 151m 228Mi
+pg|Client|ClientRead|idle|27
+pg|CPU|-|idle|2
+pg|LWLock|WALWrite|active|2
+pg|Client|ClientRead|active|1
+pgstat|11275811|16906822|8452466|6223390|681646070
+accepted|754
+pgb_pool cl_active=108 cl_waiting=0 sv_active=9 sv_idle=23 maxwait_ms=0
+redis ops=3460
+=== 09:40:55
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 49%/60% replicas=6
+top kafka-0 467m 655Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 267m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 278m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 219m 28Mi
+top notification-api-7b8c77b4f7-g4244 274m 29Mi
+top notification-api-7b8c77b4f7-mx7mt 276m 32Mi
+top notification-api-7b8c77b4f7-xxgxs 273m 55Mi
+top notification-worker-7bccd695f9-2j66g 30m 27Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 26m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 222m 9Mi
+top postgres-0 1734m 611Mi
+top redis-58577c8767-bh4m9 209m 229Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|idle|1
+pg|Client|ClientRead|active|1
+pgstat|11299729|16936040|8467159|6238921|682250480
+accepted|687
+pgb_pool cl_active=108 cl_waiting=0 sv_active=7 sv_idle=25 maxwait_ms=0
+redis ops=17451
+=== 09:41:00
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=6
+top kafka-0 467m 655Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 267m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 278m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 219m 28Mi
+top notification-api-7b8c77b4f7-g4244 274m 29Mi
+top notification-api-7b8c77b4f7-mx7mt 276m 32Mi
+top notification-api-7b8c77b4f7-xxgxs 273m 55Mi
+top notification-worker-7bccd695f9-2j66g 30m 27Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 26m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 222m 9Mi
+top postgres-0 1734m 611Mi
+top redis-58577c8767-bh4m9 209m 229Mi
+pg|Client|ClientRead|idle|28
+pg|CPU|-|active|3
+pg|IO|WalSync|active|1
+pgstat|11323197|16966732|8482426|6255412|682872243
+accepted|814
+pgb_pool cl_active=108 cl_waiting=0 sv_active=12 sv_idle=20 maxwait_ms=0
+redis ops=3317
+=== 09:41:05
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=6
+top kafka-0 467m 655Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 267m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 278m 55Mi
+top notification-api-7b8c77b4f7-9hwhd 219m 28Mi
+top notification-api-7b8c77b4f7-g4244 274m 29Mi
+top notification-api-7b8c77b4f7-mx7mt 276m 32Mi
+top notification-api-7b8c77b4f7-xxgxs 273m 55Mi
+top notification-worker-7bccd695f9-2j66g 30m 27Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 26m 20Mi
+top notification-worker-7bccd695f9-kvclk 26m 20Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 222m 9Mi
+top postgres-0 1734m 611Mi
+top redis-58577c8767-bh4m9 209m 229Mi
+pg|Client|ClientRead|idle|26
+pg|Client|ClientRead|active|2
+pg|LWLock|WALWrite|idle|2
+pg|IO|WalSync|active|1
+pg|LWLock|WALWrite|active|1
+pgstat|11347482|16995538|8497012|6271171|683473000
+accepted|779
+pgb_pool cl_active=110 cl_waiting=0 sv_active=4 sv_idle=28 maxwait_ms=0
+redis ops=17457
+=== 09:41:10
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=6
+top kafka-0 513m 657Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 272m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 276m 29Mi
+top notification-api-7b8c77b4f7-g4244 276m 33Mi
+top notification-api-7b8c77b4f7-mx7mt 268m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 270m 55Mi
+top notification-worker-7bccd695f9-2j66g 32m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 29m 21Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 29m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 194m 9Mi
+top postgres-0 1562m 612Mi
+top redis-58577c8767-bh4m9 184m 228Mi
+pg|Client|ClientRead|idle|28
+pg|CPU|-|active|2
+pg|Client|ClientRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11376291|17024174|8511277|6286893|684085993
+accepted|721
+pgb_pool cl_active=110 cl_waiting=0 sv_active=11 sv_idle=21 maxwait_ms=0
+redis ops=9489
+=== 09:41:14
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=6
+top kafka-0 513m 657Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 272m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 276m 29Mi
+top notification-api-7b8c77b4f7-g4244 276m 33Mi
+top notification-api-7b8c77b4f7-mx7mt 268m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 270m 55Mi
+top notification-worker-7bccd695f9-2j66g 32m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 29m 21Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 29m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 194m 9Mi
+top postgres-0 1562m 612Mi
+top redis-58577c8767-bh4m9 184m 228Mi
+pg|Client|ClientRead|idle|31
+pg|Client|ClientRead|active|1
+pgstat|11394358|17053816|8526106|6303113|684668218
+accepted|764
+pgb_pool cl_active=110 cl_waiting=0 sv_active=4 sv_idle=28 maxwait_ms=0
+redis ops=17317
+=== 09:41:19
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 108%/60% replicas=8
+top kafka-0 513m 657Mi
+top loadgen-s6hhb 918m 39Mi
+top notification-api-7b8c77b4f7-8gnn8 272m 33Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 276m 29Mi
+top notification-api-7b8c77b4f7-g4244 276m 33Mi
+top notification-api-7b8c77b4f7-mx7mt 268m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 270m 55Mi
+top notification-worker-7bccd695f9-2j66g 32m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 33m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 26Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 29m 21Mi
+top notification-worker-7bccd695f9-lbrcq 29m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 29m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 194m 9Mi
+top postgres-0 1562m 612Mi
+top redis-58577c8767-bh4m9 184m 228Mi
+pg|LWLock|WALWrite|active|19
+pg|CPU|-|active|5
+pg|Client|ClientRead|idle|3
+pg|IO|DataFileRead|active|3
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|11411294|17084592|8541605|6320654|685265402
+accepted|873
+pgb_pool cl_active=60 cl_waiting=52 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=9676
+=== 09:41:24
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 108%/60% replicas=8
+top kafka-0 577m 657Mi
+top loadgen-s6hhb 1014m 44Mi
+top notification-api-7b8c77b4f7-8gnn8 273m 34Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 266m 37Mi
+top notification-api-7b8c77b4f7-g4244 264m 34Mi
+top notification-api-7b8c77b4f7-mx7mt 274m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 260m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 27m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 27m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 27m 25Mi
+top notification-worker-7bccd695f9-lxc65 27m 23Mi
+top notification-worker-7bccd695f9-ptzvz 27m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 204m 9Mi
+top postgres-0 2187m 612Mi
+top redis-58577c8767-bh4m9 189m 228Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|11443069|17115428|8556906|6368794|685931821
+accepted|718
+pgb_pool cl_active=112 cl_waiting=0 sv_active=12 sv_idle=20 maxwait_ms=0
+redis ops=17432
+=== 09:41:29
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 108%/60% replicas=8
+top kafka-0 577m 657Mi
+top loadgen-s6hhb 1014m 44Mi
+top notification-api-7b8c77b4f7-8gnn8 273m 34Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 266m 37Mi
+top notification-api-7b8c77b4f7-g4244 264m 34Mi
+top notification-api-7b8c77b4f7-mx7mt 274m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 260m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 27m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 27m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 27m 25Mi
+top notification-worker-7bccd695f9-lxc65 27m 23Mi
+top notification-worker-7bccd695f9-ptzvz 27m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 204m 9Mi
+top postgres-0 2187m 612Mi
+top redis-58577c8767-bh4m9 189m 228Mi
+pg|Client|ClientRead|idle|32
+pgstat|11458375|17143376|8571117|6385094|686483263
+accepted|425
+pgb_pool cl_active=112 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=11908
+=== 09:41:34
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 577m 657Mi
+top loadgen-s6hhb 1014m 44Mi
+top notification-api-7b8c77b4f7-8gnn8 273m 34Mi
+top notification-api-7b8c77b4f7-8hzjq 264m 56Mi
+top notification-api-7b8c77b4f7-9hwhd 266m 37Mi
+top notification-api-7b8c77b4f7-g4244 264m 34Mi
+top notification-api-7b8c77b4f7-mx7mt 274m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 260m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 27m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 27m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 27m 25Mi
+top notification-worker-7bccd695f9-lxc65 27m 23Mi
+top notification-worker-7bccd695f9-ptzvz 27m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 204m 9Mi
+top postgres-0 2187m 612Mi
+top redis-58577c8767-bh4m9 189m 228Mi
+pg|Client|ClientRead|idle|26
+pg|CPU|-|active|4
+pg|CPU|-|idle|2
+pgstat|11469850|17163136|8580648|6396388|686864059
+accepted|837
+pgb_pool cl_active=113 cl_waiting=0 sv_active=8 sv_idle=24 maxwait_ms=0
+redis ops=7380
+=== 09:41:38
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 538m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 270m 41Mi
+top notification-api-7b8c77b4f7-g4244 261m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 187m 9Mi
+top postgres-0 1850m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|LWLock|WALWrite|active|15
+pg|IPC|XactGroupUpdate|active|8
+pg|CPU|-|active|4
+pg|IO|DataFileRead|active|2
+pg|IO|WalSync|active|1
+pg|LWLock|BufferContent|active|1
+pg|LWLock|XactSLRU|active|1
+pgstat|11509472|17202986|8600504|6417715|687702120
+accepted|1420
+pgb_pool cl_active=78 cl_waiting=35 sv_active=32 sv_idle=0 maxwait_ms=2
+redis ops=15433
+=== 09:41:43
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 538m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 270m 41Mi
+top notification-api-7b8c77b4f7-g4244 261m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 187m 9Mi
+top postgres-0 1850m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|Client|ClientRead|idle|24
+pg|CPU|-|active|3
+pg|CPU|-|idle|2
+pg|LWLock|WALWrite|active|2
+pg|IO|WalSync|active|1
+pgstat|11549948|17244120|8621073|6439207|688570353
+accepted|946
+pgb_pool cl_active=113 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=21889
+=== 09:41:48
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=8
+top kafka-0 538m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 270m 41Mi
+top notification-api-7b8c77b4f7-g4244 261m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 56Mi
+top notification-worker-7bccd695f9-2j66g 33m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 32m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 29m 23Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 187m 9Mi
+top postgres-0 1850m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|Client|ClientRead|idle|28
+pg|CPU|-|idle|1
+pg|IO|DataFilePrefetch|active|1
+pg|IO|WalSync|active|1
+pg|LWLock|WALWrite|active|1
+pgstat|11568679|17279056|8638719|6458093|689244913
+accepted|870
+pgb_pool cl_active=113 cl_waiting=0 sv_active=1 sv_idle=31 maxwait_ms=0
+redis ops=21848
+=== 09:41:53
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=8
+top kafka-0 462m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 272m 38Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 237m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 251m 61Mi
+top notification-worker-7bccd695f9-2j66g 28m 26Mi
+top notification-worker-7bccd695f9-6bshp 24m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 24Mi
+top notification-worker-7bccd695f9-ptzvz 24m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1828m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|Client|ClientRead|idle|32
+pgstat|11589076|17316824|8657534|6478159|689967774
+accepted|958
+pgb_pool cl_active=84 cl_waiting=31 sv_active=32 sv_idle=0 maxwait_ms=5
+redis ops=12834
+=== 09:41:58
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 105%/60% replicas=8
+top kafka-0 462m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 272m 38Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 237m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 251m 61Mi
+top notification-worker-7bccd695f9-2j66g 28m 26Mi
+top notification-worker-7bccd695f9-6bshp 24m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 24Mi
+top notification-worker-7bccd695f9-ptzvz 24m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1828m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|Client|ClientRead|idle|23
+pg|LWLock|WALWrite|active|4
+pg|CPU|-|active|2
+pg|CPU|-|idle|1
+pg|IO|DataFileRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11629280|17357002|8677695|6499355|690822835
+accepted|828
+pgb_pool cl_active=115 cl_waiting=0 sv_active=3 sv_idle=29 maxwait_ms=0
+redis ops=21715
+=== 09:42:02
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 102%/60% replicas=8
+top kafka-0 462m 657Mi
+top loadgen-s6hhb 949m 41Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 256m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 272m 38Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 237m 34Mi
+top notification-api-7b8c77b4f7-xxgxs 251m 61Mi
+top notification-worker-7bccd695f9-2j66g 28m 26Mi
+top notification-worker-7bccd695f9-6bshp 24m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 25m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 24Mi
+top notification-worker-7bccd695f9-ptzvz 24m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1828m 612Mi
+top redis-58577c8767-bh4m9 186m 228Mi
+pg|Client|ClientRead|idle|29
+pg|LWLock|WALWrite|active|2
+pg|IO|WalSync|active|1
+pgstat|11655408|17392680|8695333|6518469|691535398
+accepted|816
+pgb_pool cl_active=115 cl_waiting=0 sv_active=17 sv_idle=15 maxwait_ms=0
+redis ops=9779
+=== 09:42:07
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 102%/60% replicas=8
+top kafka-0 582m 658Mi
+top loadgen-s6hhb 1108m 48Mi
+top notification-api-7b8c77b4f7-8gnn8 299m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 297m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 297m 40Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 293m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 57Mi
+top notification-worker-7bccd695f9-2j66g 34m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1707m 612Mi
+top redis-58577c8767-bh4m9 219m 229Mi
+pg|Client|ClientRead|idle|14
+pg|LWLock|WALWrite|active|13
+pg|CPU|-|active|3
+pg|Client|ClientRead|active|1
+pg|IO|DataFileRead|active|1
+pgstat|11681910|17431732|8714646|6539560|692304257
+accepted|878
+pgb_pool cl_active=115 cl_waiting=0 sv_active=0 sv_idle=32 maxwait_ms=0
+redis ops=20725
+=== 09:42:12
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 102%/60% replicas=8
+top kafka-0 582m 658Mi
+top loadgen-s6hhb 1108m 48Mi
+top notification-api-7b8c77b4f7-8gnn8 299m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 297m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 297m 40Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 293m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 57Mi
+top notification-worker-7bccd695f9-2j66g 34m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1707m 612Mi
+top redis-58577c8767-bh4m9 219m 229Mi
+pg|Client|ClientRead|idle|17
+pg|CPU|-|idle|5
+pg|LWLock|WALWrite|active|5
+pg|Client|ClientRead|active|2
+pg|CPU|-|active|1
+pg|IO|DataFileRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11719838|17466660|8732490|6558879|693068413
+accepted|843
+pgb_pool cl_active=66 cl_waiting=49 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=6474
+=== 09:42:17
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 582m 658Mi
+top loadgen-s6hhb 1108m 48Mi
+top notification-api-7b8c77b4f7-8gnn8 299m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 297m 58Mi
+top notification-api-7b8c77b4f7-9hwhd 297m 40Mi
+top notification-api-7b8c77b4f7-g4244 276m 39Mi
+top notification-api-7b8c77b4f7-mx7mt 293m 35Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 57Mi
+top notification-worker-7bccd695f9-2j66g 34m 26Mi
+top notification-worker-7bccd695f9-6bshp 30m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 28m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 28m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 216m 9Mi
+top postgres-0 1707m 612Mi
+top redis-58577c8767-bh4m9 219m 229Mi
+pg|LWLock|BufferContent|active|14
+pg|LWLock|WALWrite|active|9
+pg|IO|DataFileWrite|active|5
+pg|CPU|-|active|2
+pg|Client|ClientRead|idle|1
+pg|IO|WalSync|active|1
+pgstat|11757566|17504730|8751474|6579539|693874077
+accepted|1272
+pgb_pool cl_active=47 cl_waiting=68 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=14458
+=== 09:42:22
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 514m 658Mi
+top loadgen-s6hhb 1098m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 296m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 289m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 284m 33Mi
+top notification-api-7b8c77b4f7-g4244 299m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 300m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 56Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 30m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 223m 9Mi
+top postgres-0 1920m 419Mi
+top redis-58577c8767-bh4m9 200m 228Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|11796820|17543632|8770864|6630336|695991984
+accepted|825
+pgb_pool cl_active=115 cl_waiting=0 sv_active=13 sv_idle=19 maxwait_ms=0
+redis ops=21701
+=== 09:42:27
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 514m 658Mi
+top loadgen-s6hhb 1098m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 296m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 289m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 284m 33Mi
+top notification-api-7b8c77b4f7-g4244 299m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 300m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 56Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 30m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 223m 9Mi
+top postgres-0 1920m 419Mi
+top redis-58577c8767-bh4m9 200m 228Mi
+pg|Client|ClientRead|idle|25
+pg|CPU|-|active|3
+pg|CPU|-|idle|1
+pg|Client|ClientRead|active|1
+pg|IO|DataFileRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11823962|17581790|8789737|6649583|699847945
+accepted|896
+pgb_pool cl_active=115 cl_waiting=0 sv_active=18 sv_idle=14 maxwait_ms=0
+redis ops=4314
+=== 09:42:32
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 514m 658Mi
+top loadgen-s6hhb 1098m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 296m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 289m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 284m 33Mi
+top notification-api-7b8c77b4f7-g4244 299m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 300m 36Mi
+top notification-api-7b8c77b4f7-xxgxs 295m 56Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 28m 23Mi
+top notification-worker-7bccd695f9-7wp6g 31m 27Mi
+top notification-worker-7bccd695f9-87l8v 28m 28Mi
+top notification-worker-7bccd695f9-jtn5b 30m 22Mi
+top notification-worker-7bccd695f9-kvclk 28m 21Mi
+top notification-worker-7bccd695f9-lbrcq 27m 25Mi
+top notification-worker-7bccd695f9-lfv78 29m 25Mi
+top notification-worker-7bccd695f9-lxc65 28m 25Mi
+top notification-worker-7bccd695f9-ptzvz 28m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 223m 9Mi
+top postgres-0 1920m 419Mi
+top redis-58577c8767-bh4m9 200m 228Mi
+pg|Client|ClientRead|idle|29
+pg|CPU|-|active|1
+pg|IO|WalSync|active|1
+pg|LWLock|WALWrite|active|1
+pgstat|11855189|17618288|8808015|6667849|704006455
+accepted|922
+pgb_pool cl_active=115 cl_waiting=0 sv_active=22 sv_idle=10 maxwait_ms=0
+redis ops=21891
+=== 09:42:36
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 521m 660Mi
+top loadgen-s6hhb 1069m 74Mi
+top notification-api-7b8c77b4f7-8gnn8 283m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 276m 59Mi
+top notification-api-7b8c77b4f7-9hwhd 285m 40Mi
+top notification-api-7b8c77b4f7-g4244 278m 42Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 58Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 26m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 25Mi
+top notification-worker-7bccd695f9-ptzvz 26m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 269m 9Mi
+top postgres-0 2488m 420Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|LWLock|WALWrite|active|16
+pg|LWLock|BufferContent|active|10
+pg|CPU|-|active|4
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|11875195|17655994|8826986|6687090|708135760
+accepted|862
+pgb_pool cl_active=115 cl_waiting=0 sv_active=7 sv_idle=25 maxwait_ms=0
+redis ops=21617
+=== 09:42:41
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 117%/60% replicas=8
+top kafka-0 521m 660Mi
+top loadgen-s6hhb 1069m 74Mi
+top notification-api-7b8c77b4f7-8gnn8 283m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 276m 59Mi
+top notification-api-7b8c77b4f7-9hwhd 285m 40Mi
+top notification-api-7b8c77b4f7-g4244 278m 42Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 58Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 26m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 25Mi
+top notification-worker-7bccd695f9-ptzvz 26m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 269m 9Mi
+top postgres-0 2488m 420Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|LWLock|WALWrite|active|26
+pg|CPU|-|active|3
+pg|Client|ClientRead|idle|2
+pg|IO|WalSync|active|1
+pgstat|11906913|17695054|8846519|6707207|712284877
+accepted|867
+pgb_pool cl_active=108 cl_waiting=7 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=3878
+=== 09:42:46
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 111%/60% replicas=8
+top kafka-0 521m 660Mi
+top loadgen-s6hhb 1069m 74Mi
+top notification-api-7b8c77b4f7-8gnn8 283m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 276m 59Mi
+top notification-api-7b8c77b4f7-9hwhd 285m 40Mi
+top notification-api-7b8c77b4f7-g4244 278m 42Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 58Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 26m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 25Mi
+top notification-worker-7bccd695f9-ptzvz 26m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 269m 9Mi
+top postgres-0 2488m 420Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|LWLock|WALWrite|active|24
+pg|Client|ClientRead|idle|4
+pg|CPU|-|active|3
+pg|Client|ClientRead|active|1
+pgstat|11932995|17729666|8863911|6724708|716269220
+accepted|1589
+pgb_pool cl_active=63 cl_waiting=52 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=20772
+=== 09:42:51
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 111%/60% replicas=8
+top kafka-0 521m 660Mi
+top loadgen-s6hhb 1069m 74Mi
+top notification-api-7b8c77b4f7-8gnn8 283m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 276m 59Mi
+top notification-api-7b8c77b4f7-9hwhd 285m 40Mi
+top notification-api-7b8c77b4f7-g4244 278m 42Mi
+top notification-api-7b8c77b4f7-mx7mt 273m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 271m 58Mi
+top notification-worker-7bccd695f9-2j66g 31m 26Mi
+top notification-worker-7bccd695f9-6bshp 29m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 26m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 26m 25Mi
+top notification-worker-7bccd695f9-lfv78 26m 25Mi
+top notification-worker-7bccd695f9-lxc65 26m 25Mi
+top notification-worker-7bccd695f9-ptzvz 26m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 269m 9Mi
+top postgres-0 2488m 420Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|Client|ClientRead|idle|31
+pg|CPU|-|active|1
+pgstat|11972445|17769164|8883588|6745199|720495874
+accepted|885
+pgb_pool cl_active=115 cl_waiting=0 sv_active=25 sv_idle=7 maxwait_ms=0
+redis ops=21297
+=== 09:42:55
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 111%/60% replicas=8
+top kafka-0 511m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 285m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 285m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 41Mi
+top notification-api-7b8c77b4f7-g4244 282m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 283m 57Mi
+top notification-worker-7bccd695f9-2j66g 30m 26Mi
+top notification-worker-7bccd695f9-6bshp 26m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 26m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 220m 9Mi
+top postgres-0 2554m 421Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|LWLock|WALWrite|active|20
+pg|Client|ClientRead|idle|8
+pg|CPU|-|active|1
+pg|CPU|-|idle|1
+pg|IO|DataFileRead|active|1
+pg|IO|WalSync|active|1
+pgstat|11996123|17805968|8901916|6764284|724534634
+accepted|1189
+pgb_pool cl_active=86 cl_waiting=29 sv_active=32 sv_idle=0 maxwait_ms=6
+redis ops=5106
+=== 09:43:00
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 113%/60% replicas=8
+top kafka-0 511m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 285m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 285m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 41Mi
+top notification-api-7b8c77b4f7-g4244 282m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 283m 57Mi
+top notification-worker-7bccd695f9-2j66g 30m 26Mi
+top notification-worker-7bccd695f9-6bshp 26m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 26m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 220m 9Mi
+top postgres-0 2554m 421Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|Client|ClientRead|idle|18
+pg|LWLock|WALWrite|active|8
+pg|CPU|-|active|5
+pg|IO|WalSync|active|1
+pgstat|12031816|17845580|8921986|6785068|729163130
+accepted|914
+pgb_pool cl_active=115 cl_waiting=0 sv_active=8 sv_idle=24 maxwait_ms=0
+redis ops=21728
+=== 09:43:05
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 113%/60% replicas=8
+top kafka-0 511m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 285m 35Mi
+top notification-api-7b8c77b4f7-8hzjq 285m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 41Mi
+top notification-api-7b8c77b4f7-g4244 282m 38Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 283m 57Mi
+top notification-worker-7bccd695f9-2j66g 30m 26Mi
+top notification-worker-7bccd695f9-6bshp 26m 23Mi
+top notification-worker-7bccd695f9-7wp6g 30m 27Mi
+top notification-worker-7bccd695f9-87l8v 26m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 26m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 26m 27Mi
+top notification-worker-7bccd695f9-ptzvz 25m 24Mi
+top pgbouncer-698d9dfc6-tbr4f 220m 9Mi
+top postgres-0 2554m 421Mi
+top redis-58577c8767-bh4m9 174m 228Mi
+pg|LWLock|WALWrite|active|12
+pg|Client|ClientRead|idle|7
+pg|CPU|-|idle|5
+pg|Client|ClientRead|active|3
+pg|CPU|-|active|3
+pg|IO|DataFileWrite|active|1
+pg|IO|WalSync|active|1
+pgstat|12046633|17865866|8931852|6795699|731402734
+accepted|1116
+pgb_pool cl_active=70 cl_waiting=45 sv_active=32 sv_idle=0 maxwait_ms=3
+redis ops=3096
+=== 09:43:10
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 113%/60% replicas=8
+top kafka-0 585m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 36Mi
+top notification-api-7b8c77b4f7-8hzjq 274m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 240m 43Mi
+top notification-api-7b8c77b4f7-g4244 279m 35Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 274m 59Mi
+top notification-worker-7bccd695f9-2j66g 29m 26Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 24m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 23m 28Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 228m 9Mi
+top postgres-0 2736m 421Mi
+top redis-58577c8767-bh4m9 189m 227Mi
+pg|Client|ClientRead|idle|23
+pg|Client|ClientRead|active|3
+pg|LWLock|WALWrite|active|3
+pg|CPU|-|active|2
+pg|IO|WalSync|active|1
+pgstat|12104218|17913448|8955620|6820657|735966548
+accepted|1348
+pgb_pool cl_active=115 cl_waiting=0 sv_active=5 sv_idle=27 maxwait_ms=0
+redis ops=12565
+=== 09:43:15
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 113%/60% replicas=8
+top kafka-0 585m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 36Mi
+top notification-api-7b8c77b4f7-8hzjq 274m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 240m 43Mi
+top notification-api-7b8c77b4f7-g4244 279m 35Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 274m 59Mi
+top notification-worker-7bccd695f9-2j66g 29m 26Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 24m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 23m 28Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 228m 9Mi
+top postgres-0 2736m 421Mi
+top redis-58577c8767-bh4m9 189m 227Mi
+pg|Client|ClientRead|idle|22
+pg|CPU|-|active|3
+pg|LWLock|WALWrite|active|3
+pg|CPU|-|idle|2
+pg|Client|ClientRead|active|1
+pg|IO|WalSync|active|1
+pgstat|12129268|17957658|8977867|6844121|740077956
+accepted|1024
+pgb_pool cl_active=78 cl_waiting=37 sv_active=32 sv_idle=0 maxwait_ms=4
+redis ops=17405
+=== 09:43:20
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 585m 659Mi
+top loadgen-s6hhb 1022m 73Mi
+top notification-api-7b8c77b4f7-8gnn8 247m 36Mi
+top notification-api-7b8c77b4f7-8hzjq 274m 57Mi
+top notification-api-7b8c77b4f7-9hwhd 240m 43Mi
+top notification-api-7b8c77b4f7-g4244 279m 35Mi
+top notification-api-7b8c77b4f7-mx7mt 286m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 274m 59Mi
+top notification-worker-7bccd695f9-2j66g 29m 26Mi
+top notification-worker-7bccd695f9-6bshp 25m 23Mi
+top notification-worker-7bccd695f9-7wp6g 29m 27Mi
+top notification-worker-7bccd695f9-87l8v 24m 28Mi
+top notification-worker-7bccd695f9-jtn5b 25m 22Mi
+top notification-worker-7bccd695f9-kvclk 25m 21Mi
+top notification-worker-7bccd695f9-lbrcq 25m 25Mi
+top notification-worker-7bccd695f9-lfv78 25m 26Mi
+top notification-worker-7bccd695f9-lxc65 23m 28Mi
+top notification-worker-7bccd695f9-ptzvz 25m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 228m 9Mi
+top postgres-0 2736m 421Mi
+top redis-58577c8767-bh4m9 189m 227Mi
+pg|Client|ClientRead|idle|25
+pg|CPU|-|active|3
+pg|LWLock|WALWrite|active|2
+pg|CPU|-|idle|1
+pg|IO|WalSync|active|1
+pgstat|12171144|17996580|8996532|6864654|743466605
+accepted|1092
+pgb_pool cl_active=110 cl_waiting=5 sv_active=32 sv_idle=0 maxwait_ms=0
+redis ops=29256
+=== 09:43:24
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 496m 746Mi
+top loadgen-s6hhb 953m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 282m 42Mi
+top notification-api-7b8c77b4f7-8hzjq 250m 63Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 40Mi
+top notification-api-7b8c77b4f7-g4244 227m 43Mi
+top notification-api-7b8c77b4f7-mx7mt 246m 45Mi
+top notification-api-7b8c77b4f7-xxgxs 240m 61Mi
+top notification-worker-7bccd695f9-2j66g 27m 26Mi
+top notification-worker-7bccd695f9-6bshp 22m 23Mi
+top notification-worker-7bccd695f9-7wp6g 25m 27Mi
+top notification-worker-7bccd695f9-87l8v 22m 28Mi
+top notification-worker-7bccd695f9-jtn5b 20m 22Mi
+top notification-worker-7bccd695f9-kvclk 22m 21Mi
+top notification-worker-7bccd695f9-lbrcq 20m 25Mi
+top notification-worker-7bccd695f9-lfv78 22m 26Mi
+top notification-worker-7bccd695f9-lxc65 24m 27Mi
+top notification-worker-7bccd695f9-ptzvz 22m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 250m 9Mi
+top postgres-0 2930m 421Mi
+top redis-58577c8767-bh4m9 188m 228Mi
+pg|LWLock|WALWrite|active|30
+pg|IO|DataFilePrefetch|active|1
+pg|IO|WalSync|active|1
+pgstat|12204821|18045626|9021531|6890934|748315855
+accepted|802
+pgb_pool cl_active=25 cl_waiting=86 sv_active=1 sv_idle=0 maxwait_ms=55
+redis ops=9450
+=== 09:43:29
+hpa keda-hpa-notification-worker (avg) replicas=12
+hpa notification-api 106%/60% replicas=8
+top kafka-0 496m 746Mi
+top loadgen-s6hhb 953m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 282m 42Mi
+top notification-api-7b8c77b4f7-8hzjq 250m 63Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 40Mi
+top notification-api-7b8c77b4f7-g4244 227m 43Mi
+top notification-api-7b8c77b4f7-mx7mt 246m 45Mi
+top notification-api-7b8c77b4f7-xxgxs 240m 61Mi
+top notification-worker-7bccd695f9-2j66g 27m 26Mi
+top notification-worker-7bccd695f9-6bshp 22m 23Mi
+top notification-worker-7bccd695f9-7wp6g 25m 27Mi
+top notification-worker-7bccd695f9-87l8v 22m 28Mi
+top notification-worker-7bccd695f9-jtn5b 20m 22Mi
+top notification-worker-7bccd695f9-kvclk 22m 21Mi
+top notification-worker-7bccd695f9-lbrcq 20m 25Mi
+top notification-worker-7bccd695f9-lfv78 22m 26Mi
+top notification-worker-7bccd695f9-lxc65 24m 27Mi
+top notification-worker-7bccd695f9-ptzvz 22m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 250m 9Mi
+top postgres-0 2930m 421Mi
+top redis-58577c8767-bh4m9 188m 228Mi
+pg|Client|ClientRead|idle|30
+pg|CPU|-|active|1
+pg|IO|DataFileRead|active|1
+pgstat|12219531|18069564|9033529|6903671|751098770
+accepted|1197
+pgb_pool cl_active=115 cl_waiting=0 sv_active=8 sv_idle=24 maxwait_ms=0
+redis ops=26131
+=== 09:43:34
+hpa keda-hpa-notification-worker (avg) replicas=11
+hpa notification-api 101%/60% replicas=8
+top kafka-0 496m 746Mi
+top loadgen-s6hhb 953m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 282m 42Mi
+top notification-api-7b8c77b4f7-8hzjq 250m 63Mi
+top notification-api-7b8c77b4f7-9hwhd 281m 40Mi
+top notification-api-7b8c77b4f7-g4244 227m 43Mi
+top notification-api-7b8c77b4f7-mx7mt 246m 45Mi
+top notification-api-7b8c77b4f7-xxgxs 240m 61Mi
+top notification-worker-7bccd695f9-2j66g 27m 26Mi
+top notification-worker-7bccd695f9-6bshp 22m 23Mi
+top notification-worker-7bccd695f9-7wp6g 25m 27Mi
+top notification-worker-7bccd695f9-87l8v 22m 28Mi
+top notification-worker-7bccd695f9-jtn5b 20m 22Mi
+top notification-worker-7bccd695f9-kvclk 22m 21Mi
+top notification-worker-7bccd695f9-lbrcq 20m 25Mi
+top notification-worker-7bccd695f9-lfv78 22m 26Mi
+top notification-worker-7bccd695f9-lxc65 24m 27Mi
+top notification-worker-7bccd695f9-ptzvz 22m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 250m 9Mi
+top postgres-0 2930m 421Mi
+top redis-58577c8767-bh4m9 188m 228Mi
+pg|LWLock|WALWrite|active|21
+pg|CPU|-|active|5
+pg|Client|ClientRead|idle|4
+pg|Client|ClientRead|active|1
+pg|IO|DataFileRead|active|1
+pgstat|12249405|18116458|9057038|6929366|755665906
+accepted|1217
+pgb_pool cl_active=92 cl_waiting=23 sv_active=32 sv_idle=0 maxwait_ms=2
+redis ops=9042
+=== 09:43:39
+hpa keda-hpa-notification-worker (avg) replicas=11
+hpa notification-api 101%/60% replicas=8
+top kafka-0 405m 661Mi
+top loadgen-s6hhb 953m 66Mi
+top notification-api-7b8c77b4f7-8gnn8 282m 43Mi
+top notification-api-7b8c77b4f7-8hzjq 250m 63Mi
+top notification-api-7b8c77b4f7-9hwhd 294m 37Mi
+top notification-api-7b8c77b4f7-g4244 285m 40Mi
+top notification-api-7b8c77b4f7-mx7mt 292m 40Mi
+top notification-api-7b8c77b4f7-xxgxs 273m 61Mi
+top notification-worker-7bccd695f9-2j66g 24m 26Mi
+top notification-worker-7bccd695f9-6bshp 21m 23Mi
+top notification-worker-7bccd695f9-7wp6g 27m 27Mi
+top notification-worker-7bccd695f9-87l8v 24m 28Mi
+top notification-worker-7bccd695f9-jtn5b 22m 22Mi
+top notification-worker-7bccd695f9-kvclk 21m 21Mi
+top notification-worker-7bccd695f9-lbrcq 23m 25Mi
+top notification-worker-7bccd695f9-lfv78 22m 25Mi
+top notification-worker-7bccd695f9-lxc65 21m 27Mi
+top notification-worker-7bccd695f9-ptzvz 22m 23Mi
+top pgbouncer-698d9dfc6-tbr4f 250m 9Mi
+top postgres-0 2588m 417Mi
+top redis-58577c8767-bh4m9 206m 227Mi
+pg|Client|ClientRead|idle|25
+pg|CPU|-|active|6
+pg|LWLock|BufferContent|active|1
+pgstat|12292815|18161326|9079680|6953967|759690725
+accepted|1151
+pgb_pool cl_active=115 cl_waiting=0 sv_active=20 sv_idle=12 maxwait_ms=0
+redis ops=19359

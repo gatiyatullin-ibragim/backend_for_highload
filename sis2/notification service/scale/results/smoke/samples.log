@@ -1,0 +1,81 @@
+=== 08:09:40
+hpa notification-api <unknown>/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top notification-api-8ff8fcf74-r9j5f 1m 5Mi
+top notification-api-8ff8fcf74-vp4dn 1m 5Mi
+top notification-worker-7b6d6b4799-cgt59 8m 10Mi
+top pgbouncer-67d97b8679-v6h8x 1m 8Mi
+top postgres-0 4m 38Mi
+top redis-58577c8767-bh4m9 10m 9Mi
+pg|Client|ClientRead|idle|2
+pgstat|46|606|27|153|13495
+accepted|0
+=== 08:09:45
+hpa notification-api <unknown>/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top notification-api-8ff8fcf74-r9j5f 1m 5Mi
+top notification-api-8ff8fcf74-vp4dn 1m 5Mi
+top notification-worker-7b6d6b4799-cgt59 8m 10Mi
+top pgbouncer-67d97b8679-v6h8x 1m 8Mi
+top postgres-0 4m 38Mi
+top redis-58577c8767-bh4m9 10m 9Mi
+pg|Client|ClientRead|idle|11
+pgstat|499|1160|339|249|25579
+accepted|3
+=== 08:09:49
+hpa notification-api <unknown>/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top notification-api-8ff8fcf74-r9j5f 1m 5Mi
+top notification-api-8ff8fcf74-vp4dn 1m 5Mi
+top notification-worker-7b6d6b4799-cgt59 8m 10Mi
+top pgbouncer-67d97b8679-v6h8x 1m 8Mi
+top postgres-0 4m 38Mi
+top redis-58577c8767-bh4m9 10m 9Mi
+pg|Client|ClientRead|idle|11
+pgstat|1075|1932|720|249|40327
+accepted|4
+=== 08:09:53
+hpa notification-api 0%/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top loadgen-hkx2g 109m 7Mi
+top notification-api-8ff8fcf74-r9j5f 30m 21Mi
+top notification-api-8ff8fcf74-vp4dn 24m 16Mi
+top notification-worker-7b6d6b4799-cgt59 7m 13Mi
+top pgbouncer-67d97b8679-v6h8x 1m 7Mi
+top postgres-0 30m 58Mi
+top redis-58577c8767-bh4m9 12m 9Mi
+pg|Client|ClientRead|idle|11
+pgstat|1651|2738|1082|254|57347
+accepted|8
+=== 08:09:58
+hpa notification-api 0%/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top loadgen-hkx2g 109m 7Mi
+top notification-api-8ff8fcf74-r9j5f 30m 21Mi
+top notification-api-8ff8fcf74-vp4dn 24m 16Mi
+top notification-worker-7b6d6b4799-cgt59 7m 13Mi
+top pgbouncer-67d97b8679-v6h8x 1m 7Mi
+top postgres-0 30m 58Mi
+top redis-58577c8767-bh4m9 12m 9Mi
+pg|Client|ClientRead|idle|11
+pgstat|2163|3390|1409|254|70514
+accepted|6
+=== 08:10:02
+hpa notification-api 0%/60% replicas=2
+hpa notification-worker <unknown>/60% replicas=1
+top kafka-0 115m 416Mi
+top loadgen-hkx2g 109m 7Mi
+top notification-api-8ff8fcf74-r9j5f 30m 21Mi
+top notification-api-8ff8fcf74-vp4dn 24m 16Mi
+top notification-worker-7b6d6b4799-cgt59 7m 13Mi
+top pgbouncer-67d97b8679-v6h8x 1m 7Mi
+top postgres-0 30m 58Mi
+top redis-58577c8767-bh4m9 12m 9Mi
+pg|Client|ClientRead|idle|11
+pgstat|2482|3800|1622|254|79268
+accepted|0

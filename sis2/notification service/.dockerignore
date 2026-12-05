@@ -1,0 +1,6 @@
+db/results
+db/charts
+db/explain
+scale/results
+*.md
+.git

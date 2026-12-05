@@ -1,0 +1,1 @@
+-target dns:///notification-api-headless:50051 -lb round_robin -stages 20s:200

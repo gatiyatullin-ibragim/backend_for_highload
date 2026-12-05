@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	"sync"
+	"time"
 )
 
 // Memory — реализация из SIS 2: две мапы под одним RWMutex.
@@ -46,5 +47,25 @@ func (m *Memory) Status(_ context.Context, id string) (string, error) {
 	}
 	return st, nil
 }
+
+func (m *Memory) UpdateStatuses(_ context.Context, ups []StatusUpdate) (int64, error) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	var n int64
+	for _, u := range ups {
+		if m.notifications[u.ID] == "accepted" {
+			m.notifications[u.ID] = u.Status
+			n++
+		}
+	}
+	return n, nil
+}
+
+// Reconcile: память не хранит время создания и тело — reconciler работает только с PostgreSQL.
+func (m *Memory) Reconcile(context.Context, time.Duration, bool, int, func([]Pending) error) (int, error) {
+	return 0, nil
+}
+
+func (m *Memory) Ping(context.Context) error { return nil }
 
 func (m *Memory) Close() {}

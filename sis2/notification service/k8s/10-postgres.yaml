@@ -1,0 +1,86 @@
+# PostgreSQL 17 (схема v2w из SIS 3 + расширения SIS 2/SIS 4; init-скрипты — ConfigMap pg-init,
+# его создаёт deploy.sh из db/sql). Данные на emptyDir: стенд, не прод (см. scale/REPORT.md §Limits).
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: postgres, namespace: sis4}
+spec:
+  serviceName: postgres
+  replicas: 1
+  selector: {matchLabels: {app: postgres}}
+  template:
+    metadata: {labels: {app: postgres}}
+    spec:
+      priorityClassName: sis4-stateful
+      containers:
+      - name: postgres
+        image: postgres:17-alpine
+        args: ["-c", "max_connections=200", "-c", "shared_buffers=256MB", "-c", "synchronous_commit=on",
+               "-c", "wal_compression=on", "-c", "checkpoint_timeout=15min", "-c", "max_wal_size=2GB",
+               "-c", "track_io_timing=on"]
+        env:
+        - {name: POSTGRES_DB, value: notif}
+        - {name: POSTGRES_USER, value: notif}
+        - {name: POSTGRES_PASSWORD, value: notif}
+        ports: [{containerPort: 5432}]
+        resources:
+          # было 1/2 CPU: в прогонах C–E PostgreSQL упирался в лимит (8 % периодов CFS throttled),
+          # пул PgBouncer 16/16 занят, очередь до 112 клиентов (scale/REPORT.md §4)
+          requests: {cpu: "2", memory: 1Gi}
+          limits: {cpu: "4", memory: 1536Mi}
+        readinessProbe:
+          exec: {command: ["pg_isready", "-U", "notif", "-d", "notif"]}
+          periodSeconds: 3
+        volumeMounts:
+        - {name: init, mountPath: /docker-entrypoint-initdb.d}
+        - {name: data, mountPath: /var/lib/postgresql/data}
+        - {name: shm, mountPath: /dev/shm}
+      volumes:
+      - {name: init, configMap: {name: pg-init}}
+      - {name: data, emptyDir: {}}
+      - {name: shm, emptyDir: {medium: Memory, sizeLimit: 256Mi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: postgres, namespace: sis4}
+spec:
+  selector: {app: postgres}
+  ports: [{port: 5432}]
+---
+# PgBouncer, transaction pooling (решение SIS 3 §7): сколько бы подов ни нагнал HPA,
+# PostgreSQL видит не больше DEFAULT_POOL_SIZE серверных соединений.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: pgbouncer, namespace: sis4}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: pgbouncer}}
+  template:
+    metadata: {labels: {app: pgbouncer}}
+    spec:
+      priorityClassName: sis4-stateful
+      containers:
+      - name: pgbouncer
+        image: edoburu/pgbouncer:latest
+        env:
+        - {name: DATABASE_URL, value: "postgres://notif:notif@postgres:5432/notif"}
+        - {name: AUTH_TYPE, value: scram-sha-256}
+        - {name: POOL_MODE, value: transaction}
+        - {name: MAX_CLIENT_CONN, value: "2000"}
+        - {name: DEFAULT_POOL_SIZE, value: "16"}
+        - {name: MAX_PREPARED_STATEMENTS, value: "200"}
+        - {name: LISTEN_PORT, value: "6432"}
+        - {name: ADMIN_USERS, value: notif}   # SHOW POOLS / SHOW STATS для анализа очереди пула
+        ports: [{containerPort: 6432}]
+        resources:
+          requests: {cpu: 250m, memory: 64Mi}
+          limits: {cpu: "1", memory: 128Mi}
+        readinessProbe:
+          tcpSocket: {port: 6432}
+          periodSeconds: 3
+---
+apiVersion: v1
+kind: Service
+metadata: {name: pgbouncer, namespace: sis4}
+spec:
+  selector: {app: pgbouncer}
+  ports: [{port: 6432}]

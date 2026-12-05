@@ -1,0 +1,10 @@
+# SIS 4, прогон R2: пока Kafka была выключена, автоскейлеры (KEDA → 12 worker-ов, HPA → 8 API)
+# заняли освободившиеся CPU-requests, и вернувшийся kafka-0 ~8 минут висел в Pending
+# ("Insufficient cpu"). Stateful-инфраструктура получает высокий приоритет: планировщик
+# вытеснит stateless-поды (их пересоздаст Deployment), а не оставит брокер/БД без места.
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata: {name: sis4-stateful}
+value: 100000
+preemptionPolicy: PreemptLowerPriority
+description: "PostgreSQL, PgBouncer, Redis, Kafka: must be schedulable even when autoscalers filled the node"

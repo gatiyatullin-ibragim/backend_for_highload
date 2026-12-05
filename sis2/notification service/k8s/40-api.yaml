@@ -1,0 +1,85 @@
+# API (gRPC :50051, HTTP :8080 для проб и /metrics). Без состояния → масштабируется HPA.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: notification-api, namespace: sis4}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: notification-api}}
+  strategy:
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  template:
+    metadata: {labels: {app: notification-api}}
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+      - name: api
+        image: notification-service:sis4
+        imagePullPolicy: Never
+        env:
+        - {name: MODE, value: api}
+        - {name: STORE, value: postgres}
+        - {name: DATABASE_URL, value: "postgres://notif:notif@pgbouncer:6432/notif?sslmode=disable"}
+        - {name: DB_MAX_CONNS, value: "16"}
+        - {name: REDIS_ADDR, value: "redis:6379"}
+        - {name: KAFKA_BROKERS, value: "kafka:9092"}
+        - {name: MAX_INFLIGHT, value: "512"}
+        - {name: MAX_CONN_AGE, value: "30s"}
+        - {name: GOMAXPROCS, value: "1"}
+        ports:
+        - {name: grpc, containerPort: 50051}
+        - {name: http, containerPort: 8080}
+        resources:
+          requests: {cpu: 250m, memory: 64Mi}
+          limits: {cpu: 500m, memory: 256Mi}
+        readinessProbe:
+          httpGet: {path: /readyz, port: http}
+          periodSeconds: 2
+          failureThreshold: 2
+        livenessProbe:
+          httpGet: {path: /healthz, port: http}
+          periodSeconds: 10
+          failureThreshold: 3
+---
+# ClusterIP: L4-балансировка по соединениям (одно gRPC/HTTP2-соединение → один под).
+apiVersion: v1
+kind: Service
+metadata: {name: notification-api, namespace: sis4}
+spec:
+  selector: {app: notification-api}
+  ports:
+  - {name: grpc, port: 50051}
+  - {name: http, port: 8080}
+---
+# Headless: DNS отдаёт IP всех готовых подов → клиентская балансировка gRPC round_robin по запросам.
+apiVersion: v1
+kind: Service
+metadata: {name: notification-api-headless, namespace: sis4}
+spec:
+  clusterIP: None
+  selector: {app: notification-api}
+  ports: [{name: grpc, port: 50051}]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: notification-api, namespace: sis4}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: notification-api}
+  minReplicas: 2
+  maxReplicas: 8
+  metrics:
+  - type: Resource
+    resource: {name: cpu, target: {type: Utilization, averageUtilization: 60}}
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies: [{type: Percent, value: 100, periodSeconds: 15}]
+    scaleDown:
+      stabilizationWindowSeconds: 60
+      policies: [{type: Pods, value: 1, periodSeconds: 30}]
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: {name: notification-api, namespace: sis4}
+spec:
+  minAvailable: 1
+  selector: {matchLabels: {app: notification-api}}
